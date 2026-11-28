@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs Advanced DSA interview preparation list.
 
 ## Progress
-- **Completed:** 15 / 65 (23.1%)
+- **Completed:** 16 / 65 (24.6%)
 
 ---
 
@@ -93,7 +93,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 
 ### 📂 Module  2.5: Monotonic Stack & Next Elem
 - [x] [Next Greater Element I](./Java/Easy/496. Next Greater Element I/)
-- [ ] Next Greater Element II
+- [x] [Next Greater Element II](./Java/Medium/503. Next Greater Element II/)
 - [ ] Daily Temperatures
 - [ ] Final Prices With a Special Discount in a Shop
 - [x] [132 Pattern](./Java/Medium/456. 132 Pattern/)

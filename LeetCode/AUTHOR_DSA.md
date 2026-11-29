@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 54 / 238 (22.7%)
+- **Completed:** 55 / 238 (23.1%)
 
 ---
 
@@ -297,7 +297,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Backspace String Compare
 - [ ] Baseball Game
 - [ ] Longest Valid Parentheses
-- [ ] Valid Parentheses
+- [x] [Valid Parentheses](./Java/Easy/20. Valid Parentheses/)
 - [ ] Decode String
 - [x] [132 Pattern](./Java/Medium/456. 132 Pattern/)
 - [x] [Next Greater Element I](./Java/Easy/496. Next Greater Element I/)

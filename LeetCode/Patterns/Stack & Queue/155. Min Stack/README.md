@@ -8,8 +8,8 @@
 Stack, Design
 
 ### 🚀 Performance
-- **Runtime:** 35 ms
-- **Memory:** 99.1 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 

@@ -8,8 +8,8 @@
 Array, Dynamic Programming, Stack, Monotonic Stack
 
 ### 🚀 Performance
-- **Runtime:** 63 ms
-- **Memory:** 68.2 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 

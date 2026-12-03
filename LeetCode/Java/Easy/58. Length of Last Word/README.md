@@ -19,7 +19,7 @@ Given a string  `s`  consisting of words and spaces, return  *the length of the 
 
 A  **word**  is a maximal substring consisting of non-space characters only.
 
-OriginalJava **Example 1:**
+**Example 1:**
 
 ```
 Input: s = "Hello World"

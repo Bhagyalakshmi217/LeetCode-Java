@@ -8,8 +8,8 @@
 Dynamic Programming, Bit Manipulation
 
 ### 🚀 Performance
-- **Runtime:** 2 ms
-- **Memory:** 48.2 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 

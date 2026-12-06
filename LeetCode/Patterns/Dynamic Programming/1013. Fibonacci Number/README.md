@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/fibonacci-number/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
 ### 💡 Tags
 Math, Dynamic Programming, Recursion, Memoization
 
 ### 🚀 Performance
-- **Runtime:** 665 ms
-- **Memory:** 12.4 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 

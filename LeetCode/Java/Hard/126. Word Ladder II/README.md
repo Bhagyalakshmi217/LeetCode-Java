@@ -8,8 +8,8 @@
 Hash Table, String, Backtracking, Breadth-First Search, Bidirectional Search
 
 ### 🚀 Performance
-- **Runtime:** 17 ms
-- **Memory:** 47 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 

@@ -26,7 +26,7 @@ The  **count-and-say**  sequence is a sequence of digit strings defined by the r
 
 Given a positive integer  `n` , return  *the*  `nth`  *element of the  **count-and-say**  sequence* .
 
-OriginalJava **Example 1:**
+**Example 1:**
 
 **Input:**  n = 4
 

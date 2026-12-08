@@ -8,12 +8,11 @@ class Solution {
         long a = Math.abs((long) dividend);
         long b = Math.abs((long) divisor);
 
-        int sign = (dividend < 0) ^ (divisor < 0) ? -1 : 1;
+        boolean negative = (dividend < 0) ^ (divisor < 0);
 
         long quotient = 0;
 
         while (a >= b) {
-
             long temp = b;
             long multiple = 1;
 
@@ -26,6 +25,10 @@ class Solution {
             quotient += multiple;
         }
 
-        return (int) (sign * quotient);
+        if (negative) {
+            return (int) (-quotient);
+        }
+
+        return (int) quotient;
     }
 }

@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 59 / 238 (24.8%)
+- **Completed:** 60 / 238 (25.2%)
 
 ---
 
@@ -192,7 +192,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Rotate String
 - [ ] First Palindromic String
 - [ ] Reverse Only Letters
-- [ ] Reverse Vowels of a String
+- [x] [Reverse Vowels of a String](./Java/Easy/Reverse Vowels of a String/)
 - [x] [Longest Substring Without Repeating Characters](./Java/Medium/3. Longest Substring Without Repeating Characters/)
 - [ ] Jewels and Stones
 - [ ] Find the Difference

@@ -8,8 +8,8 @@
 Array, Stack, Simulation
 
 ### 🚀 Performance
-- **Runtime:** 2 ms
-- **Memory:** 46.5 MB
+- **Runtime:** 135 ms
+- **Memory:** 45.9 MB
 
 ---
 

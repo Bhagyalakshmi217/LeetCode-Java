@@ -8,8 +8,8 @@
 String, Stack, Greedy, Monotonic Stack
 
 ### 🚀 Performance
-- **Runtime:** 25 ms
-- **Memory:** 47.4 MB
+- **Runtime:** 14 ms
+- **Memory:** 47.1 MB
 
 ---
 

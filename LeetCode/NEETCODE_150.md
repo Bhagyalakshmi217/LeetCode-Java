@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 83 / 150 (55.3%)
+- **Completed:** 84 / 150 (56.0%)
 
 ---
 
@@ -86,7 +86,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 ### 📂 Tries
 - [x] [Implement Trie (Prefix Tree)](./Java/Medium/208. Implement Trie Prefix Tree/)
 - [ ] Design Add and Search Words Data Structure
-- [ ] Word Search II
+- [x] [Word Search II](./Java/Hard/212. Word Search II/)
 
 ### 📂 Heap / Priority Queue
 - [ ] Kth Largest Element in a Stream

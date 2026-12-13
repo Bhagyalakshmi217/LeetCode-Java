@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs Advanced DSA interview preparation list.
 
 ## Progress
-- **Completed:** 17 / 65 (26.2%)
+- **Completed:** 18 / 65 (27.7%)
 
 ---
 
@@ -12,7 +12,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 ### 📂 Module  1.1: Linked List Fundamentals &
 - [ ] Add Two Numbers
 - [ ] Merge Two Sorted Lists
-- [ ] Remove Linked List Elements
+- [x] [Remove Linked List Elements](./Java/Easy/Remove Linked List Elements/)
 - [x] [Reverse Linked List](./Java/Easy/206. Reverse Linked List/)
 - [ ] Delete Node in a Linked List
 - [x] [Middle of the Linked List](./Java/Easy/908. Middle of the Linked List/)

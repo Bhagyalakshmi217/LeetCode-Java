@@ -3,7 +3,7 @@
 Track your progress on the Grind 75 coding interview preparation list.
 
 ## Progress
-- **Completed:** 59 / 75 (78.7%)
+- **Completed:** 60 / 75 (80.0%)
 
 ---
 
@@ -26,7 +26,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [x] [Number of 1 Bits](./Java/Easy/191. Number of 1 Bits/)
 - [x] [Counting Bits](./Java/Easy/338. Counting Bits/)
 - [x] [Missing Number](./Java/Easy/268. Missing Number/)
-- [ ] Reverse Bits
+- [x] [Reverse Bits](./Java/Easy/190. Reverse Bits/)
 
 ### 📂 Dynamic Programming
 - [x] [Climbing Stairs](./Java/Easy/70. Climbing Stairs/)

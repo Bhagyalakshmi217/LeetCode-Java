@@ -15,6 +15,8 @@ Array, Hash Table, Sorting
 
 ### 📜 Problem Description
 
+**Note:** The updated title is  **"Smallest Missing Integer Greater Than or Equal to Sequential Prefix Sum".**
+
 You are given a  **0-indexed**  array of integers  `nums` .
 
 A prefix  `nums[0..i]`  is  **sequential**  if, for all  `1 <= j <= i` ,  `nums[j] = nums[j - 1] + 1` . In particular, the prefix consisting only of  `nums[0]`  is  **sequential** .

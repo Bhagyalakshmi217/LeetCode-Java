@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
 ### 💡 Tags
 Math
 
 ### 🚀 Performance
-- **Runtime:** 0 ms
-- **Memory:** 12.5 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 

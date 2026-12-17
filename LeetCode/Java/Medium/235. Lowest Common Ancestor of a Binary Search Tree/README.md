@@ -8,8 +8,8 @@
 Tree, Depth-First Search, Binary Search Tree, Binary Tree, Binary Lifting, Lowest Common Ancestor
 
 ### 🚀 Performance
-- **Runtime:** 6 ms
-- **Memory:** 47.9 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 

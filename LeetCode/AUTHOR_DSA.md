@@ -195,7 +195,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Reverse Vowels of a String](./Java/Easy/345. Reverse Vowels of a String/)
 - [x] [Longest Substring Without Repeating Characters](./Java/Medium/3. Longest Substring Without Repeating Characters/)
 - [ ] Jewels and Stones
-- [x] [Find the Difference](./Java/Easy/Find the Difference/)
+- [x] [Find the Difference](./Java/Easy/389. Find the Difference/)
 - [ ] Ransom Note
 - [ ] Check Two String Arrays Are Equivalent
 - [ ] Delete Capital Letters Check

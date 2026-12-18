@@ -8,8 +8,8 @@
 Stack, Tree, Design, Binary Search Tree, Binary Tree, Iterator
 
 ### 🚀 Performance
-- **Runtime:** 18 ms
-- **Memory:** 49.6 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 

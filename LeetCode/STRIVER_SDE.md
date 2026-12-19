@@ -11,7 +11,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 
 ### 📂 Arrays & Matrix
 - [x] [Set Matrix Zeroes](./Java/Medium/73. Set Matrix Zeroes/)
-- [x] [Pascal's Triangle](./Python/Easy/118. Pascals Triangle/)
+- [x] [Pascal's Triangle](./Java/Easy/118. Pascals Triangle/)
 - [x] [Next Permutation](./Java/Medium/31. Next Permutation/)
 - [x] [Maximum Subarray](./Java/Medium/53. Maximum Subarray/)
 - [x] [Sort Colors](./Java/Medium/75. Sort Colors/)

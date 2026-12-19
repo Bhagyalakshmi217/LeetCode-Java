@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/pascals-triangle/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
 ### 💡 Tags
 Array, Dynamic Programming
 
 ### 🚀 Performance
-- **Runtime:** 0 ms
-- **Memory:** 12.3 MB
+- **Runtime:** 1 ms
+- **Memory:** 43.2 MB
 
 ---
 

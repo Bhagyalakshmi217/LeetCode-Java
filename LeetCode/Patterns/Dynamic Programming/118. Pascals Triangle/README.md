@@ -15,9 +15,11 @@ Array, Dynamic Programming
 
 ### 📜 Problem Description
 
-Given an integer  `numRows` , return the first numRows of  **Pascal's triangle** .
+You are given an integer  `numRows` .
 
-In  **Pascal's triangle** , each number is the sum of the two numbers directly above it as shown:
+Return the first  `numRows`  of  **Pascal's triangle** .
+
+In  **Pascal's triangle** , each number is the sum of the two numbers directly above it and the first and last number on each row must be equal to 1, as shown below:
 
  ![image](https://upload.wikimedia.org/wikipedia/commons/0/0d/PascalTriangleAnimated2.gif) 
 

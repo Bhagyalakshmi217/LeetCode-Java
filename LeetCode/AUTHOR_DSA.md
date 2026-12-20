@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 63 / 238 (26.5%)
+- **Completed:** 64 / 238 (26.9%)
 
 ---
 
@@ -55,7 +55,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ### 📂 MODULE  2.8: GREEDY, SIMULATION & OPTIMI
 - [ ] Broken Calculator
-- [ ] N-th Digit
+- [x] [N-th Digit](./Java/Medium/Nth Digit/)
 - [ ] Reach Target Score
 - [ ] Rectangle Area
 - [ ] Minimum Operations to Make Array Equal

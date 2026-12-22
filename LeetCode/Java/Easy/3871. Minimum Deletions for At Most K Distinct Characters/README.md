@@ -9,7 +9,7 @@ Hash Table, String, Greedy, Sorting, Counting
 
 ### 🚀 Performance
 - **Runtime:** 4 ms
-- **Memory:** 43.7 MB
+- **Memory:** 43.5 MB
 
 ---
 

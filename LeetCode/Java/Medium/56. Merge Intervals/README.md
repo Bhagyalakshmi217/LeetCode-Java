@@ -9,7 +9,7 @@ Array, Sorting, Quicksort
 
 ### 🚀 Performance
 - **Runtime:** 8 ms
-- **Memory:** 48.6 MB
+- **Memory:** 48.7 MB
 
 ---
 

@@ -8,8 +8,8 @@
 Linked List, Stack, Recursion, Monotonic Stack
 
 ### 🚀 Performance
-- **Runtime:** 6 ms
-- **Memory:** 140.9 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 

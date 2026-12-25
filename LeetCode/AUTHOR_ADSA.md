@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs Advanced DSA interview preparation list.
 
 ## Progress
-- **Completed:** 20 / 65 (30.8%)
+- **Completed:** 21 / 65 (32.3%)
 
 ---
 
@@ -20,7 +20,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 
 ### 📂 Module  1.2: Insertion, Deletion & Posit
 - [x] [Remove Nth Node From End of List](./Java/Medium/19. Remove Nth Node From End of List/)
-- [ ] Rotate List
+- [x] [Rotate List](./Java/Medium/Rotate List/)
 - [x] [Reverse Linked List II](./Java/Medium/92. Reverse Linked List II/)
 - [ ] Odd Even Linked List
 - [ ] Merge In Between Linked Lists

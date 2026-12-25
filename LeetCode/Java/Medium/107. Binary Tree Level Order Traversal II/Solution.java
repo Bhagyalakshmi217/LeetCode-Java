@@ -25,10 +25,8 @@ class Solution {
                 if (curr.right != null)
                     q.add(curr.right);
             }
-
             result.add(0, level);
         }
-
         return result;
     }
 }

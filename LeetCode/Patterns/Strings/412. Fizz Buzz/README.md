@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/fizz-buzz/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
 ### 💡 Tags
 Math, String, Simulation
 
 ### 🚀 Performance
 - **Runtime:** 1 ms
-- **Memory:** 13.4 MB
+- **Memory:** 46.3 MB
 
 ---
 

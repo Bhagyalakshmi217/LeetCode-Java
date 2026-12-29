@@ -9,7 +9,7 @@ Hash Table, Two Pointers, String, Greedy
 
 ### 🚀 Performance
 - **Runtime:** 5 ms
-- **Memory:** 43.1 MB
+- **Memory:** 42.7 MB
 
 ---
 

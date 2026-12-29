@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/partition-labels/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
 ### 💡 Tags
 Hash Table, Two Pointers, String, Greedy
 
 ### 🚀 Performance
-- **Runtime:** 4 ms
-- **Memory:** 12.3 MB
+- **Runtime:** 5 ms
+- **Memory:** 43.1 MB
 
 ---
 

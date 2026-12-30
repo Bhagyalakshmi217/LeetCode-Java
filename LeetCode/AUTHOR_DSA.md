@@ -43,7 +43,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ### 📂 MODULE  2.6: GCD, LCM & EUCLIDEAN ALGORI
 - [ ] Water and Jug Problem
-- [x] [Count Odd Numbers in an Interval Range](./Python/Easy/1630. Count Odd Numbers in an Interval Range/)
+- [x] [Count Odd Numbers in an Interval Range](./Java/Easy/1630. Count Odd Numbers in an Interval Range/)
 
 ### 📂 MODULE  2.7: SERIES, FACTORIAL & NUMBER
 - [ ] Factorial Trailing Zeroes

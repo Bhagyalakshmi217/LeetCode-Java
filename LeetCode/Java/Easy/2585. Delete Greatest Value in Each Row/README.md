@@ -8,8 +8,8 @@
 Array, Sorting, Heap (Priority Queue), Matrix, Simulation
 
 ### 🚀 Performance
-- **Runtime:** 9 ms
-- **Memory:** 46.9 MB
+- **Runtime:** 7 ms
+- **Memory:** 46.5 MB
 
 ---
 

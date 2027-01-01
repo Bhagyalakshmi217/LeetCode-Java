@@ -1,5 +1,5 @@
 class Solution {
-    public List<Integer> majorityElementTwo(int[] nums) {
+    public List<Integer> majorityElement(int[] nums) {
         int count1=0;
         int count2=0;
         int candidate1=0;
